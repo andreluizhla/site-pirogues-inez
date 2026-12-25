@@ -15,10 +15,5 @@ Basta abrir o arquivo `index.html` no navegador. Não precisa instalar nenhuma f
 Quase tudo fica concentrado em um único arquivo:
 - [`assets/js/config.js`](assets/js/config.js)
 
-Nele você pode:
-1. Trocar `brandName` quando escolherem um nome definitivo.
-2. Substituir os números de telefone (`phoneWhatsApp` e `phoneDisplay`) em `whatsapp.primary` e `whatsapp.contacts`.
-3. Alterar preços, descrições ou adicionar novos itens em `products`.
-
 ## Imagens
-As imagens ficam em `assets/img/`. Para trocar por fotos reais, basta substituir os arquivos mantendo o mesmo nome (ou atualizar o caminho em `assets/js/config.js`).
+As imagens ficam em `assets/img/`.
