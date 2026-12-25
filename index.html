@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<link>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pirogues da Inêz - Pirogues e Massas Artesanais</title>
+  <meta name="description" content="Pirogues tradicionais pré-cozidos, nhoque cozido e fettuccine artesanal feitos pela Inêz e seus filhos André e Maísa. Atendimento em Pinhais e Curitiba (PR)." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="min-h-screen flex flex-col">
+  <div id="site-header"></div>
+
+  <main class="flex-1">
+    <!-- Hero -->
+    <section class="relative overflow-hidden">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12 md:py-20 grid md:grid-cols-2 gap-10 items-center">
+        <div class="space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#f2e7d5] border border-[#e2c282] text-xs font-semibold uppercase tracking-[0.14em] text-[#8f2d27]">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">star</span>
+            <span>Tradição de Família • Pinhais e Curitiba</span>
+          </div>
+
+          <h1 class="font-serif-display text-4xl sm:text-5xl lg:text-[3.4rem] font-bold leading-[1.12] text-[#2c1d15]">
+            Pirogues tradicionais feitos à mão, com sabor de casa.
+          </h1>
+
+          <p class="text-base sm:text-lg text-[#6b5446] leading-relaxed max-w-xl">
+            Feitos com carinho pela <strong class="text-[#2c1d15]">Inêz</strong> e seus filhos <strong class="text-[#2c1d15]">André</strong> e <strong class="text-[#2c1d15]">Maísa</strong>. Massas fresquinhas, pré-cozidas e prontas para levar o aconchego da tradição do Leste Europeu para a sua mesa.
+          </p>
+
+          <div class="flex flex-wrap gap-3 pt-1">
+            <a href="cardapio.html" class="btn-crimson px-7 py-3.5 rounded-full text-sm font-semibold">
+              Ver Cardápio e Pedir
+            </a>
+            <a href="sobre.html" class="btn-outline-gold px-7 py-3.5 rounded-full text-sm font-semibold">
+              Conhecer Nossa História
+            </a>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-x-6 gap-y-2 pt-3 text-sm text-[#6b5446]">
+            <span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[18px] text-[#c5933a]" aria-hidden="true">schedule</span>Atendimento todos os dias</span>
+            <span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[18px] text-[#c5933a]" aria-hidden="true">payments</span>Pix e Dinheiro</span>
+            <span class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[18px] text-[#c5933a]" aria-hidden="true">inventory_2</span>Bandejas de 500g</span>
+          </div>
+        </div>
+
+        <div class="relative">
+          <div class="absolute -inset-3 rounded-[2rem] border border-[#c5933a]/40 -rotate-2 pointer-events-none hidden sm:block"></div>
+          <div class="relative rounded-3xl overflow-hidden border-2 border-[#e2c282] shadow-xl bg-[#f2e7d5]">
+            <img
+              src="assets/img/hero-pirogues.jpg"
+              alt="Pirogues tradicionais artesanais servidos em prato de cerâmica com cebola caramelizada"
+              class="w-full h-[340px] sm:h-[430px] object-cover"
+            />
+          </div>
+          <div class="absolute -bottom-4 left-4 sm:left-6 bg-[#fffdf9] border border-[#e2c282] rounded-2xl px-4 py-3 shadow-lg">
+            <p class="text-[11px] uppercase tracking-wider text-[#6b5446]">Pirogue pré-cozido (16 un.)</p>
+            <p class="font-serif-display text-2xl font-bold text-[#8f2d27]">R$ 15,00</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Faixa de aviso sobre encomenda -->
+    <section class="bg-[#8f2d27] text-[#fbf6ee] border-y border-[#c5933a]/60">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left text-sm">
+        <p>
+          <span class="text-[#e2c282] font-semibold">Dica de encomenda:</span>
+          atendemos todos os dias em <strong>Pinhais e Curitiba</strong>. Para garantir tudo fresquinho, recomendamos pedir com <strong>1 a 2 dias de antecedência</strong>.
+        </p>
+        <a href="cardapio.html" class="text-[#e2c282] font-semibold underline underline-offset-4 hover:text-white shrink-0 inline-flex items-center gap-1">
+          <span>Montar pedido</span>
+          <span class="material-symbols-outlined text-[18px] no-underline" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Destaques do cardápio -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 py-16 md:py-20">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <p class="text-xs font-semibold uppercase tracking-[0.18em] text-[#8f2d27]">Nosso Cardápio</p>
+        <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-[#2c1d15] mt-2">
+          Sabores simples, feitos com dedicação
+        </h2>
+        <div class="folk-divider my-4">
+          <span class="material-symbols-outlined text-[#c5933a] text-[18px]" aria-hidden="true">diamond</span>
+        </div>
+        <p class="text-[#6b5446]">
+          Trabalhamos com bandejas práticas de 500g. Nos pirogues, a <strong>massa artesanal é a mesma</strong> — o que muda é o recheio: só batata, batata com calabresa ou batata com bacon.
+        </p>
+      </div>
+
+      <div id="home-highlights" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+      <div class="text-center mt-10">
+        <a href="cardapio.html" class="btn-outline-gold inline-block px-7 py-3 rounded-full text-sm font-semibold">
+          Ver cardápio completo (6 opções)
+        </a>
+      </div>
+    </section>
+
+    <!-- Como pedir -->
+    <section class="bg-[#f2e7d5]/70 border-y border-[#e5d4b7] py-16 md:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <p class="text-xs font-semibold uppercase tracking-[0.18em] text-[#8f2d27]">Simples e Rápido</p>
+          <h2 class="font-serif-display text-3xl sm:text-4xl font-bold text-[#2c1d15] mt-2">
+            Como fazer seu pedido
+          </h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="card-warm rounded-2xl p-6 text-center">
+            <div class="w-12 h-12 mx-auto rounded-full bg-[#8f2d27] text-[#fbf6ee] font-serif-display text-xl font-bold flex items-center justify-center border-2 border-[#e2c282]">
+              1
+            </div>
+            <h3 class="font-serif-display text-xl font-bold mt-4 text-[#2c1d15]">Escolha seus sabores</h3>
+            <p class="text-sm text-[#6b5446] mt-2 leading-relaxed">
+              Navegue pelo cardápio e adicione suas bandejas de pirogue, nhoque ou fettuccine ao carrinho.
+            </p>
+          </div>
+
+          <div class="card-warm rounded-2xl p-6 text-center">
+            <div class="w-12 h-12 mx-auto rounded-full bg-[#8f2d27] text-[#fbf6ee] font-serif-display text-xl font-bold flex items-center justify-center border-2 border-[#e2c282]">
+              2
+            </div>
+            <h3 class="font-serif-display text-xl font-bold mt-4 text-[#2c1d15]">Envie pelo WhatsApp</h3>
+            <p class="text-sm text-[#6b5446] mt-2 leading-relaxed">
+              O carrinho monta a mensagem prontinha com itens, total, cidade e data desejada. É só enviar!
+            </p>
+          </div>
+
+          <div class="card-warm rounded-2xl p-6 text-center">
+            <div class="w-12 h-12 mx-auto rounded-full bg-[#8f2d27] text-[#fbf6ee] font-serif-display text-xl font-bold flex items-center justify-center border-2 border-[#e2c282]">
+              3
+            </div>
+            <h3 class="font-serif-display text-xl font-bold mt-4 text-[#2c1d15]">Combine e saboreie</h3>
+            <p class="text-sm text-[#6b5446] mt-2 leading-relaxed">
+              Confirmamos o horário de entrega ou retirada em Pinhais ou Curitiba. Pagamento em Pix ou Dinheiro.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Prévia da história -->
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 py-16 md:py-20">
+      <div class="card-warm rounded-3xl overflow-hidden grid md:grid-cols-2">
+        <div class="img-frame h-72 md:h-auto">
+          <img
+            src="assets/img/fettuccine.jpg"
+            alt="Massas frescas feitas em família"
+            class="w-full h-full object-cover"
+          />
+        </div>
+        <div class="p-8 sm:p-10 md:p-12 flex flex-col justify-center space-y-4">
+          <p class="text-xs font-semibold uppercase tracking-[0.18em] text-[#8f2d27]">Nossa História</p>
+          <h2 class="font-serif-display text-3xl font-bold text-[#2c1d15] leading-snug">
+            De uma cozinha de família para diversas mesas em Pinhais e Curitiba
+          </h2>
+          <p class="text-[#6b5446] leading-relaxed">
+            Tudo começou durante as aulas de Gastronomia da <strong class="text-[#2c1d15]">Inêz</strong>, quando um professor pediu para ela fazer alguns pirogues. Os colegas gostaram, começaram a pedir também e o boca a boca trouxe novos clientes. Hoje, com a ajuda dos filhos <strong class="text-[#2c1d15]">André</strong> e <strong class="text-[#2c1d15]">Maísa</strong>, seguimos fazendo cada bandeja com o mesmo carinho do começo.
+          </p>
+          <div class="pt-2">
+            <a href="sobre.html" class="text-[#8f2d27] font-semibold hover:text-[#6e201c] inline-flex items-center gap-1.5">
+              <span>Leia a história completa</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const mount = document.getElementById("home-highlights");
+      if (!mount || !window.SITE_CONFIG) return;
+
+      const featured = window.SITE_CONFIG.products.slice(0, 3);
+      mount.innerHTML = featured
+        .map(
+          (p) => `
+          <article class="card-warm rounded-2xl overflow-hidden flex flex-col">
+            <div class="img-frame h-56">
+              <img src="${p.image}" alt="${p.name}" class="w-full h-full object-cover" />
+              <span class="absolute top-3 left-3 bg-[#fbf6ee]/95 border border-[#e2c282] text-[#8f2d27] text-xs font-semibold px-3 py-1 rounded-full">
+                ${p.badge}
+              </span>
+            </div>
+            <div class="p-5 flex-1 flex flex-col">
+              <p class="text-xs text-[#6b5446]">${p.subtitle}</p>
+              <h3 class="font-serif-display text-xl font-bold text-[#2c1d15] mt-1">${p.name}</h3>
+              <p class="text-sm text-[#6b5446] mt-2 leading-relaxed flex-1">${p.description}</p>
+              <div class="flex items-center justify-between pt-4 mt-4 border-t border-[#e5d4b7]/70">
+                <span class="font-serif-display text-2xl font-bold text-[#8f2d27]">${window.PirogueApp.formatBRL(p.price)}</span>
+                <button
+                  type="button"
+                  data-add="${p.id}"
+                  class="btn-crimson px-4 py-2 rounded-full text-xs font-semibold cursor-pointer inline-flex items-center gap-1"
+                >
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add_shopping_cart</span>
+                  <span>Adicionar</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        `
+        )
+        .join("");
+
+      mount.querySelectorAll("[data-add]").forEach((btn) => {
+        btn.addEventListener("click", () => window.PirogueApp.addToCart(btn.dataset.add, 1, btn));
+      });
+    });
+  </script>
+</body>
+</html>

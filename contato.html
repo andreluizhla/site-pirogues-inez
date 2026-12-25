@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato — Pirogues da Inêz</title>
+  <meta name="description" content="Faça sua encomenda de pirogues e massas artesanais em Pinhais e Curitiba. Atendimento todos os dias pelo WhatsApp." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="min-h-screen flex flex-col">
+  <div id="site-header"></div>
+
+  <main class="flex-1">
+    <section class="bg-[#f2e7d5]/75 border-b border-[#e5d4b7]">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12 md:py-16 text-center">
+        <p class="text-xs font-semibold uppercase tracking-[0.18em] text-[#8f2d27]">Fale Conosco</p>
+        <h1 class="font-serif-display text-4xl sm:text-5xl font-bold text-[#2c1d15] mt-2">Contato e Encomendas</h1>
+        <div class="folk-divider my-4">
+          <span class="material-symbols-outlined text-[#c5933a] text-[18px]" aria-hidden="true">diamond</span>
+        </div>
+        <p class="text-[#6b5446] max-w-xl mx-auto">
+          Tire dúvidas, combine horários de entrega ou faça seu pedido direto pelo WhatsApp.
+        </p>
+      </div>
+    </section>
+
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 py-14 md:py-20 grid lg:grid-cols-2 gap-10">
+      <!-- Canais de WhatsApp e Informações -->
+      <div class="space-y-6">
+        <h2 class="font-serif-display text-2xl sm:text-3xl font-bold text-[#2c1d15]">
+          Atendimento pelo WhatsApp
+        </h2>
+        <p class="text-[#6b5446] leading-relaxed">
+          Para agilizar o atendimento, os pedidos do carrinho vão direto para o WhatsApp principal. Se preferir, você também pode falar com a gente abaixo:
+        </p>
+
+        <div id="contacts-list" class="space-y-4"></div>
+
+        <div class="card-warm rounded-2xl p-6 space-y-3">
+          <h3 class="font-serif-display text-xl font-bold text-[#2c1d15]">Informações Úteis</h3>
+          <ul class="space-y-2.5 text-sm text-[#6b5446]">
+            <li class="flex items-start gap-2"><span class="material-symbols-outlined text-[18px] text-[#8f2d27] shrink-0 mt-0.5" aria-hidden="true">location_on</span><span><strong class="text-[#2c1d15]">Área de atendimento:</strong> Pinhais e Curitiba (PR)</span></li>
+            <li class="flex items-start gap-2"><span class="material-symbols-outlined text-[18px] text-[#8f2d27] shrink-0 mt-0.5" aria-hidden="true">schedule</span><span><strong class="text-[#2c1d15]">Horário:</strong> Atendimento todos os dias</span></li>
+            <li class="flex items-start gap-2"><span class="material-symbols-outlined text-[18px] text-[#8f2d27] shrink-0 mt-0.5" aria-hidden="true">event</span><span><strong class="text-[#2c1d15]">Antecedência recomendada:</strong> 1 a 2 dias para garantir tudo fresquinho e entregue no prazo</span></li>
+            <li class="flex items-start gap-2"><span class="material-symbols-outlined text-[18px] text-[#8f2d27] shrink-0 mt-0.5" aria-hidden="true">payments</span><span><strong class="text-[#2c1d15]">Formas de pagamento:</strong> Pix e Dinheiro</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Mensagem rápida -->
+      <div class="card-warm rounded-3xl p-7 sm:p-9">
+        <h2 class="font-serif-display text-2xl font-bold text-[#2c1d15]">Envie uma mensagem rápida</h2>
+        <p class="text-sm text-[#6b5446] mt-1">
+          Preencha os campos abaixo e abriremos a conversa pronta no WhatsApp.
+        </p>
+
+        <form id="contact-form" class="mt-6 space-y-4">
+          <div>
+            <label for="c-name" class="block text-sm font-medium text-[#2c1d15] mb-1">Seu nome</label>
+            <input id="c-name" type="text" required placeholder="Como podemos te chamar?" class="w-full px-4 py-2.5 rounded-xl border border-[#e5d4b7] bg-[#fbf6ee]/60 focus:outline-none focus:border-[#8f2d27]" />
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label for="c-city" class="block text-sm font-medium text-[#2c1d15] mb-1">Cidade</label>
+              <select id="c-city" class="w-full px-4 py-2.5 rounded-xl border border-[#e5d4b7] bg-[#fbf6ee]/60 focus:outline-none focus:border-[#8f2d27]">
+                <option value="Pinhais">Pinhais</option>
+                <option value="Curitiba">Curitiba</option>
+              </select>
+            </div>
+            <div>
+              <label for="c-topic" class="block text-sm font-medium text-[#2c1d15] mb-1">Assunto</label>
+              <select id="c-topic" class="w-full px-4 py-2.5 rounded-xl border border-[#e5d4b7] bg-[#fbf6ee]/60 focus:outline-none focus:border-[#8f2d27]">
+                <option value="Fazer uma encomenda">Fazer uma encomenda</option>
+                <option value="Dúvida sobre sabores/preparo">Dúvida sobre sabores/preparo</option>
+                <option value="Entrega e horários">Entrega e horários</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="c-message" class="block text-sm font-medium text-[#2c1d15] mb-1">Mensagem</label>
+            <textarea id="c-message" rows="4" required placeholder="Escreva sua dúvida ou o que gostaria de encomendar..." class="w-full px-4 py-2.5 rounded-xl border border-[#e5d4b7] bg-[#fbf6ee]/60 focus:outline-none focus:border-[#8f2d27]"></textarea>
+          </div>
+
+          <button type="submit" class="w-full btn-crimson py-3.5 rounded-full text-sm font-semibold cursor-pointer inline-flex items-center justify-center gap-2">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+            <span>Abrir no WhatsApp</span>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const cfg = window.SITE_CONFIG;
+      const list = document.getElementById("contacts-list");
+      if (list && cfg) {
+        list.innerHTML = cfg.whatsapp.contacts
+          .map(
+            (c) => `
+            <div class="card-warm rounded-2xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <div class="flex items-center gap-2">
+                  <p class="font-serif-display text-xl font-bold text-[#2c1d15]">${c.name}</p>
+                  ${
+                    c.recommended
+                      ? `<span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-[#f2e7d5] text-[#8f2d27] border border-[#e2c282]">Principal</span>`
+                      : ""
+                  }
+                </div>
+                <p class="text-sm text-[#6b5446]">${c.role}</p>
+                <p class="text-sm font-semibold text-[#2c1d15] mt-1">${c.phoneDisplay}</p>
+              </div>
+              <a
+                href="https://wa.me/${c.phoneWhatsApp}?text=${encodeURIComponent(`Olá, ${c.name}! Vim pelo site e gostaria de informações sobre os pirogues.`)}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-crimson px-5 py-2.5 rounded-full text-xs font-semibold text-center shrink-0 inline-flex items-center justify-center gap-1.5"
+              >
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chat</span>
+                <span>Chamar no WhatsApp</span>
+              </a>
+            </div>
+          `
+          )
+          .join("");
+      }
+
+      document.getElementById("contact-form")?.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const name = document.getElementById("c-name")?.value.trim() || "";
+        const city = document.getElementById("c-city")?.value || "Pinhais";
+        const topic = document.getElementById("c-topic")?.value || "Encomenda";
+        const message = document.getElementById("c-message")?.value.trim() || "";
+
+        const text = [
+          `Olá, ${cfg.whatsapp.primaryName}! Vim pelo site.`,
+          `*Nome:* ${name}`,
+          `*Cidade:* ${city}`,
+          `*Assunto:* ${topic}`,
+          "",
+          message
+        ].join("\n");
+
+        const url = `https://wa.me/${cfg.whatsapp.primary}?text=${encodeURIComponent(text)}`;
+        window.open(url, "_blank", "noopener,noreferrer");
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,216 @@
+
+:root {
+  --linen: #fbf6ee;
+  --linen-dark: #f2e7d5;
+  --parchment: #e5d4b7;
+  --crimson: #8f2d27;
+  --crimson-dark: #6e201c;
+  --gold: #c5933a;
+  --gold-light: #e2c282;
+  --espresso: #2c1d15;
+  --muted: #6b5446;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--linen);
+  color: var(--espresso);
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background-image:
+    radial-gradient(rgba(197, 147, 58, 0.06) 1px, transparent 1px),
+    radial-gradient(rgba(143, 45, 39, 0.03) 1px, transparent 1px);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+h1, h2, h3, h4, .font-serif-display {
+  font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+}
+
+/* Ajuste padrão para Google Material Symbols Outlined */
+.material-symbols-outlined {
+  font-variation-settings:
+    'FILL' 0,
+    'wght' 400,
+    'GRAD' 0,
+    'opsz' 24;
+  vertical-align: middle;
+  line-height: 1;
+  user-select: none;
+}
+
+.folk-border {
+  height: 10px;
+  width: 100%;
+  background-color: var(--crimson);
+  background-image:
+    linear-gradient(135deg, var(--gold) 25%, transparent 25%),
+    linear-gradient(225deg, var(--gold) 25%, transparent 25%),
+    linear-gradient(45deg, var(--linen) 25%, transparent 25%),
+    linear-gradient(315deg, var(--linen) 25%, transparent 25%);
+  background-position: 10px 0, 10px 0, 0 0, 0 0;
+  background-size: 18px 9px;
+  background-repeat: repeat-x;
+  opacity: 0.9;
+}
+
+.folk-border-inverted {
+  height: 10px;
+  width: 100%;
+  background-color: var(--crimson);
+  background-image:
+    linear-gradient(135deg, var(--gold) 25%, transparent 25%),
+    linear-gradient(225deg, var(--gold) 25%, transparent 25%),
+    linear-gradient(45deg, var(--linen) 25%, transparent 25%),
+    linear-gradient(315deg, var(--linen) 25%, transparent 25%);
+  background-position: 10px 0, 10px 0, 0 0, 0 0;
+  background-size: 20px 10px;
+  background-repeat: repeat-x;
+  transform: scaleY(-1);
+  opacity: 0.9;
+}
+
+.folk-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.folk-divider::before,
+.folk-divider::after {
+  content: '';
+  height: 1px;
+  width: 64px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+
+/* Cartões com sombra suave e transição elegante */
+.card-warm {
+  background-color: #fffdf9;
+  border: 1px solid var(--parchment);
+  box-shadow: 0 8px 24px -12px rgba(44, 29, 21, 0.14);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.card-warm:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 32px -12px rgba(44, 29, 21, 0.2);
+  border-color: var(--gold-light);
+}
+
+/* Botões principais */
+.btn-crimson {
+  background-color: var(--crimson);
+  color: #fffaf3;
+  transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.btn-crimson:hover {
+  background-color: var(--crimson-dark);
+  box-shadow: 0 6px 18px -6px rgba(143, 45, 39, 0.55);
+}
+
+.btn-crimson:active {
+  transform: scale(0.98);
+}
+
+.btn-outline-gold {
+  border: 1.5px solid var(--gold);
+  color: var(--espresso);
+  background-color: transparent;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-outline-gold:hover {
+  background-color: var(--linen-dark);
+  border-color: var(--crimson);
+  color: var(--crimson-dark);
+}
+
+/* Link ativo no menu */
+.nav-link {
+  position: relative;
+  color: var(--espresso);
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--crimson);
+}
+
+.nav-link.active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -6px;
+  height: 2px;
+  background-color: var(--gold);
+  border-radius: 2px;
+}
+
+/* Animação da gaveta do carrinho */
+.cart-backdrop {
+  transition: opacity 0.25s ease;
+}
+
+.cart-drawer {
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Animações de feedback ao adicionar no carrinho (reiniciam a cada clique) */
+@keyframes badge-pop {
+  0% { transform: scale(1); }
+  35% { transform: scale(1.42); }
+  70% { transform: scale(0.92); }
+  100% { transform: scale(1); }
+}
+
+@keyframes btn-pulse {
+  0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(197, 147, 58, 0.55); }
+  45% { transform: scale(0.94); box-shadow: 0 0 0 8px rgba(197, 147, 58, 0); }
+  100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(197, 147, 58, 0); }
+}
+
+@keyframes toast-bump {
+  0% { transform: translate(-50%, 0) scale(1); }
+  35% { transform: translate(-50%, -6px) scale(1.05); }
+  100% { transform: translate(-50%, 0) scale(1); }
+}
+
+.animate-badge-pop {
+  animation: badge-pop 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.animate-btn-pulse {
+  animation: btn-pulse 0.38s ease-out;
+}
+
+.animate-toast-bump {
+  animation: toast-bump 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Toast de feedback ao adicionar item */
+.toast {
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+/* Animação sutil para a entrada de imagens */
+.img-frame {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--linen-dark);
+}
+
+.img-frame img {
+  transition: transform 0.5s ease;
+}
+
+.card-warm:hover .img-frame img {
+  transform: scale(1.04);
+}
