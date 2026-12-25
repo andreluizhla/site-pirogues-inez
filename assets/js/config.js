@@ -6,7 +6,7 @@
 window.SITE_CONFIG = {
   brandName: "Pirogues da Inêz",
   brandTagline: "Cozinha de Família • Pinhais e Curitiba",
-  cityArea: "Pinhais e Curitiba (PR)",
+  cityArea: "Pinhais e região",
   hours: "Atendimento todos os dias",
   leadTimeNote: "Recomendamos pedir com 1 a 2 dias de antecedência para garantir produção fresquinha e entrega no prazo.",
   paymentMethods: ["Pix", "Dinheiro"],

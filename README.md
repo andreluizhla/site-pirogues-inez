@@ -1,6 +1,6 @@
-# Pirogues da Inêz (nome provisório)
+# Pirogues da Inêz
 
-Site simples feito em **HTML, Tailwind CSS e JavaScript puro** para a venda de pirogues e massas artesanais feitos por **Inêz, André e Maísa**, atendendo **Pinhais e Curitiba (PR)**.
+Site simples feito em **HTML, Tailwind CSS e JavaScript puro** para a venda de pirogues e massas artesanais feitos por **Inêz, André e Maísa**, atendendo **Pinhais e região**.
 
 ## Páginas
 - `index.html` — Início (apresentação, destaques, como pedir e prévia da história)
